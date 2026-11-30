@@ -83,7 +83,7 @@ taze sıkılmış portakal suyu	a-meyve-suyu-portakal-taze|portakal-suyu
 bir bira	bira
 bir kadeh kırmızı şarap	sarap-kirmizi
 rakı bir duble	raki|a-raki-duble
-bir kutu red bull	a-enerji-icecegi-redbull
+bir kutu red bull	a-enerji-icecegi-redbull|m-ic-red-bull
 latte	latte
 büyük boy latte	latte
 cappuccino	cappuccino
@@ -200,15 +200,15 @@ ruffles	b-ruffles-original
 doritos	b-doritos-nacho
 pringles	b-pringles-original
 lays klasik	b-lays-klasik
-coca cola zero	kola-light
+coca cola zero	kola-light|m-ic-coca-cola-zero
 fanta	a-fanta
 sprite	a-sprite
 7up	a-sprite
 uludağ gazoz	a-gazoz-uludag
-cappy portakal	a-meyve-suyu-portakal-nektar|portakal-suyu
-lipton ice tea	buzlu-cay
+cappy portakal	a-meyve-suyu-portakal-nektar|portakal-suyu|m-ic-cappy-portakal
+lipton ice tea	buzlu-cay|m-ic-lipton-seftali
 sütaş ayran	b-sutas-ayran|ayran
-pınar süt	a-sut-uht-tam|sut
+pınar süt	a-sut-uht-tam|sut|m-st-pinar-sut
 activia	b-activia-sade
 kuzu pirzola	kuzu-pirzola
 tavuk kanat 6 tane	tavuk-kanat|tavuk-kanat-izgara
