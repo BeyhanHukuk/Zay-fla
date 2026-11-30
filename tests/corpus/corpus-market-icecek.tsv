@@ -1,0 +1,121 @@
+bir kutu coca cola içtim	m-ic-coca-cola
+1 şişe kokakola	m-ic-coca-cola
+2 bardak koka kola	m-ic-coca-cola
+bir kutu coca cola zero	m-ic-coca-cola-zero
+1 şişe kokakola zero içtim	m-ic-coca-cola-zero
+bir kutu coca cola light	m-ic-coca-cola-light
+1 kutu kokakola layt	m-ic-coca-cola-light
+bir kutu coca cola lime	m-ic-coca-cola-lime
+bir kutu pepsi içtim	m-ic-pepsi
+1 şişe pepsi kola	m-ic-pepsi
+2 bardak pepsi	m-ic-pepsi
+bir kutu pepsi max	m-ic-pepsi-zero
+1 kutu pepsi zero içtim	m-ic-pepsi-zero
+bir kutu pepsi twist	m-ic-pepsi-twist
+bir kutu cola turka	m-ic-cola-turka
+1 bardak kola turka içtim	m-ic-cola-turka
+bir kutu cola turka zero	m-ic-cola-turka-zero
+bir kutu schweppes mandalina	m-ic-schweppes-mandalina
+1 bardak şveps mandalina	m-ic-schweppes-mandalina
+bir kutu schweppes tonik	m-ic-schweppes-tonik
+1 bardak şveps içtim	m-ic-schweppes-tonik
+bir şişe beypazarı	m-ic-beypazari
+2 şişe beypazari maden suyu içtim	m-ic-beypazari
+bir şişe kızılay maden suyu	m-ic-kizilay
+1 şişe kizilay soda içtim	m-ic-kizilay
+bir şişe uludağ maden suyu	m-ic-uludag-maden
+bir şişe sarıkız	m-ic-sarikiz
+bir şişe şekersiz uludağ gazoz	m-ic-uludag-gazoz-zero
+bir kutu lipton ice tea	m-ic-lipton-seftali
+1 şişe lipton şeftali içtim	m-ic-lipton-seftali
+2 bardak lipton aystı	m-ic-lipton-seftali
+bir kutu lipton limon	m-ic-lipton-limon
+1 şişe limonlu lipton	m-ic-lipton-limon
+bir kutu lipton mango	m-ic-lipton-mango
+bir kutu lipton karpuz	m-ic-lipton-karpuz
+bir kutu lipton zero	m-ic-lipton-zero
+1 şişe şekersiz lipton	m-ic-lipton-zero
+bir kutu fuse tea	m-ic-fuse-seftali
+1 şişe fuse tea şeftali	m-ic-fuse-seftali
+2 bardak fuze tea içtim	m-ic-fuse-seftali
+bir kutu fuse tea limon	m-ic-fuse-limon
+1 şişe limonlu fuse tea	m-ic-fuse-limon
+bir kutu fuse tea karpuz	m-ic-fuse-karpuz
+bir kutu fuse tea mango	m-ic-fuse-mango
+bir kutu fuse tea kavun çilek	m-ic-fuse-kavun-cilek
+bir kutu fuse tea zero	m-ic-fuse-zero
+bir kutu red bull içtim	m-ic-red-bull
+1 redbull	m-ic-red-bull
+2 kutu ret bul	m-ic-red-bull
+bir kutu red bull sugarfree	m-ic-red-bull-sugarfree
+1 kutu şekersiz red bull	m-ic-red-bull-sugarfree
+bir kutu red bull tropical	m-ic-red-bull-edition
+bir kutu monster içtim	m-ic-monster
+1 monster energy	m-ic-monster
+yarım kutu monstır	m-ic-monster
+bir kutu monster ultra	m-ic-monster-ultra
+1 kutu beyaz monster	m-ic-monster-ultra
+bir kutu monster mango loco	m-ic-monster-mango-loco
+bir kutu burn içtim	m-ic-burn
+1 burn enerji	m-ic-burn
+bir kutu burn zero	m-ic-burn-zero
+bir kutu effect içtim	m-ic-effect
+1 kutu efekt enerji	m-ic-effect
+bir kutu hell enerji	m-ic-hell
+1 hell energy içtim	m-ic-hell
+bir şişe powerade içtim	m-ic-powerade
+yarım şişe powerade ice blast	m-ic-powerade
+bir kutu cappy şeftali	m-ic-cappy-seftali
+1 bardak kepi şeftali nektarı	m-ic-cappy-seftali
+bir kutu cappy vişne	m-ic-cappy-visne
+1 bardak kepi vişne nektarı	m-ic-cappy-visne
+bir kutu cappy kayısı	m-ic-cappy-kayisi
+1 bardak kepi kayısı nektarı	m-ic-cappy-kayisi
+bir kutu cappy karışık	m-ic-cappy-karisik
+1 bardak kepi karışık meyve nektarı	m-ic-cappy-karisik
+bir kutu cappy portakal	m-ic-cappy-portakal
+1 bardak kepi %100 portakal	m-ic-cappy-portakal
+bir kutu dimes şeftali	m-ic-dimes-seftali
+1 bardak dimez şeftali nektarı	m-ic-dimes-seftali
+bir kutu dimes vişne	m-ic-dimes-visne
+1 bardak dimez vişne nektarı	m-ic-dimes-visne
+bir kutu dimes kayısı	m-ic-dimes-kayisi
+1 bardak dimez kayısı nektarı	m-ic-dimes-kayisi
+bir kutu dimes karışık	m-ic-dimes-karisik
+1 bardak dimez karışık meyve nektarı	m-ic-dimes-karisik
+bir kutu dimes portakal	m-ic-dimes-portakal
+1 bardak dimez %100 portakal	m-ic-dimes-portakal
+bir kutu meysu şeftali	m-ic-meysu-seftali
+1 bardak meyşu şeftali nektarı	m-ic-meysu-seftali
+bir kutu meysu vişne	m-ic-meysu-visne
+1 bardak meyşu vişne nektarı	m-ic-meysu-visne
+bir kutu meysu kayısı	m-ic-meysu-kayisi
+1 bardak meyşu kayısı nektarı	m-ic-meysu-kayisi
+bir kutu meysu karışık	m-ic-meysu-karisik
+1 bardak meyşu karışık meyve nektarı	m-ic-meysu-karisik
+bir kutu tamek şeftali	m-ic-tamek-seftali
+1 bardak tamek meyve şeftali nektarı	m-ic-tamek-seftali
+bir kutu tamek vişne	m-ic-tamek-visne
+1 bardak tamek meyve vişne nektarı	m-ic-tamek-visne
+bir kutu tamek kayısı	m-ic-tamek-kayisi
+1 bardak tamek meyve kayısı nektarı	m-ic-tamek-kayisi
+bir kutu tamek karışık	m-ic-tamek-karisik
+1 bardak tamek meyve karışık meyve nektarı	m-ic-tamek-karisik
+bir şişe cappy pulpy	m-ic-cappy-pulpy
+1 bardak cappy pulpy portakal	m-ic-cappy-pulpy
+bir kutu dimes nar suyu	m-ic-dimes-nar
+bir şişe doğanay şalgam	m-ic-doganay-salgam
+1 bardak doganay salgam suyu içtim	m-ic-doganay-salgam
+bir şişe doğanay acısız şalgam	m-ic-doganay-salgam-acisiz
+bir şişe kaplan şalgam	m-ic-kaplan-salgam
+bir paket jacobs 3ü1 arada	m-ic-jacobs-3u1
+2 paket jacobs üçü bir arada içtim	m-ic-jacobs-3u1
+bir kutu nescafe xpress	m-ic-nescafe-xpress-latte
+1 kutu neskafe ekspres latte içtim	m-ic-nescafe-xpress-latte
+bir şişe starbucks frappuccino şişe	m-ic-starbucks-frappuccino-sise
+1 starbucks hazır frappuccino	m-ic-starbucks-frappuccino-sise
+bir starbucks hazır latte	m-ic-starbucks-latte-hazir
+1 adet starbucks chilled latte	m-ic-starbucks-latte-hazir
+bir bardak vefa bozası	m-ic-vefa-boza
+1 su bardağı vefa boza içtim	m-ic-vefa-boza
+bir kutu schweppes zero tonik	m-ic-schweppes-zero-tonik

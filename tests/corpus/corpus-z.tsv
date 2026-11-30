@@ -2,18 +2,18 @@ kola	kola
 bir kutu kola	kola
 iki kutu kola	kola
 bir şişe kola	kola
-coca cola	kola
-bir kutu coca cola	kola
-pepsi	kola
-bir kutu pepsi	kola
-pepsi içtim	kola
-cola turka	kola
-kola turka	kola
+coca cola	kola|m-ic-coca-cola
+bir kutu coca cola	kola|m-ic-coca-cola
+pepsi	kola|m-ic-pepsi
+bir kutu pepsi	kola|m-ic-pepsi
+pepsi içtim	kola|m-ic-pepsi
+cola turka	kola|m-ic-cola-turka
+kola turka	kola|m-ic-cola-turka
 bir bardak kola	kola
 1 lt kola	kola
 kutu kola içtim	kola
-cocacola	kola
-coca-cola	kola
+cocacola	kola|m-ic-coca-cola
+coca-cola	kola|m-ic-coca-cola
 iki bardak kola	kola
 bir sise kola	kola
 kola icti	kola
@@ -21,18 +21,18 @@ yarım litre kola	kola
 bir kutu pepsi ve bir poşet cips	kola
 kola zero	kola-light
 bir kutu kola zero	kola-light
-coca cola zero	kola-light
-bir kutu coca cola zero	kola-light
-pepsi max	kola-light
-bir kutu pepsi max	kola-light
+coca cola zero	kola-light|m-ic-coca-cola-zero
+bir kutu coca cola zero	kola-light|m-ic-coca-cola-zero
+pepsi max	kola-light|m-ic-pepsi-zero
+bir kutu pepsi max	kola-light|m-ic-pepsi-zero
 şekersiz kola	kola-light
 diyet kola	kola-light
 kola light	kola-light
 cola zero	kola-light
-coke zero	kola-light
-diet coke	kola-light
+coke zero	kola-light|m-ic-coca-cola-zero
+diet coke	kola-light|m-ic-coca-cola-light
 sıfır şekerli kola	kola-light
-pepsi zero	kola-light
+pepsi zero	kola-light|m-ic-pepsi-zero
 kola sıfır	kola-light
 bir kutu sekersiz kola	kola-light
 zero kola	kola-light
@@ -73,14 +73,14 @@ bir şişe gazoz	gazoz
 bir bardak gazoz	gazoz
 gazoz içtim	gazoz
 cam gazozu	gazoz
-schweppes	a-tonik
+schweppes	a-tonik|m-ic-schweppes-tonik
 tonik	a-tonik
 bir şişe tonik	a-tonik
-schweppes tonik	a-tonik
+schweppes tonik	a-tonik|m-ic-schweppes-tonik
 tonik su	a-tonik
 tonic water	a-tonik
 tonik light	a-tonik-light
-schweppes light tonik	a-tonik-light
+schweppes light tonik	a-tonik-light|m-ic-schweppes-zero-tonik
 şekersiz tonik	a-tonik-light
 soda	soda
 bir şişe soda	soda
@@ -90,16 +90,16 @@ iki soda	soda
 bir soda	soda
 maden suyu	a-maden-suyu
 bir şişe maden suyu	a-maden-suyu
-beypazarı	a-maden-suyu
-beypazarı maden suyu	a-maden-suyu
-bir şişe beypazarı	a-maden-suyu
+beypazarı	a-maden-suyu|m-ic-beypazari
+beypazarı maden suyu	a-maden-suyu|m-ic-beypazari
+bir şişe beypazarı	a-maden-suyu|m-ic-beypazari
 sade maden suyu	a-maden-suyu
 gazlı maden suyu	a-maden-suyu
 sodalı	a-maden-suyu
-sarıkız	a-maden-suyu
-sarıkız maden suyu	a-maden-suyu
+sarıkız	a-maden-suyu|m-ic-sarikiz
+sarıkız maden suyu	a-maden-suyu|m-ic-sarikiz
 bir şişe maden suyu içtim	a-maden-suyu
-uludağ maden suyu	a-maden-suyu
+uludağ maden suyu	a-maden-suyu|m-ic-uludag-maden
 niğde gazozu	a-maden-suyu
 limonlu maden suyu	a-maden-suyu-limonlu
 meyveli maden suyu	a-maden-suyu-limonlu
@@ -120,62 +120,62 @@ su içtim	su
 2 su bardağı su	su
 bir damacana su	su
 ice tea şeftali	a-buzlu-cay-seftali
-lipton ice tea şeftali	a-buzlu-cay-seftali
+lipton ice tea şeftali	a-buzlu-cay-seftali|m-ic-lipton-seftali
 bir şişe ice tea şeftali	a-buzlu-cay-seftali
-fuse tea şeftali	a-buzlu-cay-seftali
+fuse tea şeftali	a-buzlu-cay-seftali|m-ic-fuse-seftali
 nestea şeftali	a-buzlu-cay-seftali
 soğuk çay şeftali	a-buzlu-cay-seftali
 şeftalili buzlu çay	a-buzlu-cay-seftali
-lipton şeftali	a-buzlu-cay-seftali
+lipton şeftali	a-buzlu-cay-seftali|m-ic-lipton-seftali
 ice tea limon	a-buzlu-cay-limon
-lipton ice tea limon	a-buzlu-cay-limon
-fuse tea limon	a-buzlu-cay-limon
+lipton ice tea limon	a-buzlu-cay-limon|m-ic-lipton-limon
+fuse tea limon	a-buzlu-cay-limon|m-ic-fuse-limon
 nestea limon	a-buzlu-cay-limon
 limonlu ice tea	a-buzlu-cay-limon
 soğuk çay limon	a-buzlu-cay-limon
-lipton limon	a-buzlu-cay-limon
+lipton limon	a-buzlu-cay-limon|m-ic-lipton-limon
 ice tea	buzlu-cay
 buzlu çay	buzlu-cay
 soğuk çay	buzlu-cay
 bir şişe ice tea	buzlu-cay
 bir kutu ice tea	buzlu-cay
-lipton ice tea	buzlu-cay
-fuse tea	buzlu-cay
+lipton ice tea	buzlu-cay|m-ic-lipton-seftali
+fuse tea	buzlu-cay|m-ic-fuse-seftali
 nestea	buzlu-cay
 iki ice tea	buzlu-cay
 ice tea light	a-buzlu-cay-light
-lipton ice tea zero	a-buzlu-cay-light
-fuse tea zero	a-buzlu-cay-light
+lipton ice tea zero	a-buzlu-cay-light|m-ic-lipton-zero
+fuse tea zero	a-buzlu-cay-light|m-ic-fuse-zero
 şekersiz ice tea	a-buzlu-cay-light
 ice tea şekersiz	a-buzlu-cay-light
 soğuk çay light	a-buzlu-cay-light
 ice tea mango	a-buzlu-cay-meyveli
-fuse tea mango	a-buzlu-cay-meyveli
+fuse tea mango	a-buzlu-cay-meyveli|m-ic-fuse-mango
 ice tea orman meyveli	a-buzlu-cay-meyveli
 ice tea karpuz	a-buzlu-cay-meyveli
 fuse tea orman meyveli	a-buzlu-cay-meyveli
 cappy	a-meyve-suyu-karisik-nektar
 bir kutu cappy	a-meyve-suyu-karisik-nektar
 cappy meyve suyu	a-meyve-suyu-karisik-nektar
-cappy karışık	a-meyve-suyu-karisik-nektar
+cappy karışık	a-meyve-suyu-karisik-nektar|m-ic-cappy-karisik
 sunny karışık meyve suyu	a-meyve-suyu-karisik-nektar
-dimes karışık meyve suyu	a-meyve-suyu-karisik-nektar
-meysu karışık	a-meyve-suyu-karisik-nektar
+dimes karışık meyve suyu	a-meyve-suyu-karisik-nektar|m-ic-dimes-karisik
+meysu karışık	a-meyve-suyu-karisik-nektar|m-ic-meysu-karisik
 karışık meyve suyu	a-meyve-suyu-karisik-nektar
 bir kutu karışık meyve suyu	a-meyve-suyu-karisik-nektar
-tamek karışık	a-meyve-suyu-karisik-nektar
-cappy portakal	a-meyve-suyu-portakal-nektar
-cappy portakal suyu	a-meyve-suyu-portakal-nektar
+tamek karışık	a-meyve-suyu-karisik-nektar|m-ic-tamek-karisik
+cappy portakal	a-meyve-suyu-portakal-nektar|m-ic-cappy-portakal
+cappy portakal suyu	a-meyve-suyu-portakal-nektar|m-ic-cappy-portakal
 dimes portakal	a-meyve-suyu-portakal-nektar
 sunny portakal	a-meyve-suyu-portakal-nektar
 meysu portakal	a-meyve-suyu-portakal-nektar
 portakal nektarı	a-meyve-suyu-portakal-nektar
-bir kutu cappy portakal	a-meyve-suyu-portakal-nektar
+bir kutu cappy portakal	a-meyve-suyu-portakal-nektar|m-ic-cappy-portakal
 bir kutu portakallı meyve suyu	a-meyve-suyu-portakal-nektar
 %100 portakal suyu	a-meyve-suyu-portakal-100
 kutu portakal suyu	a-meyve-suyu-portakal-100
-cappy pulpy portakal	a-meyve-suyu-portakal-100
-dimes %100 portakal	a-meyve-suyu-portakal-100
+cappy pulpy portakal	a-meyve-suyu-portakal-100|m-ic-cappy-pulpy
+dimes %100 portakal	a-meyve-suyu-portakal-100|m-ic-dimes-portakal
 hazır portakal suyu	a-meyve-suyu-portakal-100
 taze portakal suyu	a-meyve-suyu-portakal-taze|portakal-suyu
 taze sıkılmış portakal suyu	a-meyve-suyu-portakal-taze
@@ -183,24 +183,24 @@ portakal suyu taze sıkma	a-meyve-suyu-portakal-taze|portakal-suyu
 bir bardak taze portakal suyu	a-meyve-suyu-portakal-taze
 iki bardak taze sıkma portakal suyu	a-meyve-suyu-portakal-taze
 şeftali suyu	a-meyve-suyu-seftali
-cappy şeftali	a-meyve-suyu-seftali
-dimes şeftali	a-meyve-suyu-seftali
+cappy şeftali	a-meyve-suyu-seftali|m-ic-cappy-seftali
+dimes şeftali	a-meyve-suyu-seftali|m-ic-dimes-seftali
 bir kutu şeftali suyu	a-meyve-suyu-seftali
 şeftali nektarı	a-meyve-suyu-seftali
-meysu şeftali	a-meyve-suyu-seftali
+meysu şeftali	a-meyve-suyu-seftali|m-ic-meysu-seftali
 sunny şeftali	a-meyve-suyu-seftali
 kayısı suyu	a-meyve-suyu-kayisi
-cappy kayısı	a-meyve-suyu-kayisi
-dimes kayısı	a-meyve-suyu-kayisi
+cappy kayısı	a-meyve-suyu-kayisi|m-ic-cappy-kayisi
+dimes kayısı	a-meyve-suyu-kayisi|m-ic-dimes-kayisi
 kayısı nektarı	a-meyve-suyu-kayisi
 bir kutu kayısı suyu	a-meyve-suyu-kayisi
-meysu kayısı	a-meyve-suyu-kayisi
+meysu kayısı	a-meyve-suyu-kayisi|m-ic-meysu-kayisi
 vişne suyu	a-meyve-suyu-visne-100|a-meyve-suyu-visne
-cappy vişne	a-meyve-suyu-visne
-dimes vişne	a-meyve-suyu-visne
+cappy vişne	a-meyve-suyu-visne|m-ic-cappy-visne
+dimes vişne	a-meyve-suyu-visne|m-ic-dimes-visne
 vişne nektarı	a-meyve-suyu-visne
 bir kutu vişne suyu	a-meyve-suyu-visne
-meysu vişne	a-meyve-suyu-visne
+meysu vişne	a-meyve-suyu-visne|m-ic-meysu-visne
 nar suyu	a-meyve-suyu-nar-taze|a-meyve-suyu-nar
 bir bardak nar suyu	a-meyve-suyu-nar-taze|a-meyve-suyu-nar
 nar suyu içtim	a-meyve-suyu-nar
@@ -276,45 +276,45 @@ bir kutu ayran	ayran
 ayran içtim	ayran
 sütaş ayran içtim	ayran
 yayla ayran	ayran
-içim ayran	ayran
-pınar ayran	ayran
+içim ayran	ayran|m-st-icim-ayran
+pınar ayran	ayran|m-st-pinar-ayran
 bir bardak ayran içtim	ayran
 kefir	kefir
 bir bardak kefir	kefir
 kefir içtim	kefir
 sütaş kefir	kefir|b-sutas-kefir
-içim kefir	kefir
+içim kefir	kefir|m-st-icim-kefir
 bir şişe kefir	kefir
-red bull	a-enerji-icecegi-redbull
-redbull	a-enerji-icecegi-redbull
-bir kutu red bull	a-enerji-icecegi-redbull
-monster	a-enerji-icecegi-redbull
-monster energy	a-enerji-icecegi-redbull
-bir kutu monster	a-enerji-icecegi-redbull
-burn	a-enerji-icecegi-redbull
-bir kutu burn	a-enerji-icecegi-redbull
-hell enerji	a-enerji-icecegi-redbull
+red bull	a-enerji-icecegi-redbull|m-ic-red-bull
+redbull	a-enerji-icecegi-redbull|m-ic-red-bull
+bir kutu red bull	a-enerji-icecegi-redbull|m-ic-red-bull
+monster	a-enerji-icecegi-redbull|m-ic-monster
+monster energy	a-enerji-icecegi-redbull|m-ic-monster
+bir kutu monster	a-enerji-icecegi-redbull|m-ic-monster
+burn	a-enerji-icecegi-redbull|m-ic-burn
+bir kutu burn	a-enerji-icecegi-redbull|m-ic-burn
+hell enerji	a-enerji-icecegi-redbull|m-ic-hell
 enerji içeceği	a-enerji-icecegi-redbull|enerji-icecegi
 bir kutu enerji içeceği	a-enerji-icecegi-redbull
-redbull içtim	a-enerji-icecegi-redbull
+redbull içtim	a-enerji-icecegi-redbull|m-ic-red-bull
 enerji içeceği içtim	a-enerji-icecegi-redbull
-bir kutu redbull	a-enerji-icecegi-redbull
-red bull sugarfree	a-enerji-icecegi-sekersiz
-şekersiz red bull	a-enerji-icecegi-sekersiz
-red bull zero	a-enerji-icecegi-sekersiz
-monster zero	a-enerji-icecegi-sekersiz
-monster ultra	a-enerji-icecegi-sekersiz
+bir kutu redbull	a-enerji-icecegi-redbull|m-ic-red-bull
+red bull sugarfree	a-enerji-icecegi-sekersiz|m-ic-red-bull-sugarfree
+şekersiz red bull	a-enerji-icecegi-sekersiz|m-ic-red-bull-sugarfree
+red bull zero	a-enerji-icecegi-sekersiz|m-ic-red-bull-sugarfree
+monster zero	a-enerji-icecegi-sekersiz|m-ic-monster-ultra
+monster ultra	a-enerji-icecegi-sekersiz|m-ic-monster-ultra
 şekersiz enerji içeceği	a-enerji-icecegi-sekersiz
-sugar free redbull	a-enerji-icecegi-sekersiz
+sugar free redbull	a-enerji-icecegi-sekersiz|m-ic-red-bull-sugarfree
 büyük kutu enerji içeceği	a-enerji-icecegi-500
 500 ml monster	a-enerji-icecegi-500
 500 ml enerji içeceği	a-enerji-icecegi-500
 500 ml red bull	a-enerji-icecegi-500
-powerade	a-sporcu-icecegi
+powerade	a-sporcu-icecegi|m-ic-powerade
 gatorade	a-sporcu-icecegi
 izotonik içecek	a-sporcu-icecegi
 sporcu içeceği	a-sporcu-icecegi
-bir şişe powerade	a-sporcu-icecegi
+bir şişe powerade	a-sporcu-icecegi|m-ic-powerade
 bir şişe gatorade	a-sporcu-icecegi
 isotonik	a-sporcu-icecegi
 izotonik	a-sporcu-icecegi
@@ -735,7 +735,7 @@ bir kutu kakaolu süt	kakaolu-sut
 bir şişe kakaolu süt	kakaolu-sut
 pınar kakaolu süt	kakaolu-sut|b-pinar-kakaolu-sut
 sütaş kakaolu süt	kakaolu-sut|b-sutas-kakaolu-sut
-içim kakaolu süt	kakaolu-sut
+içim kakaolu süt	kakaolu-sut|m-st-icim-kakaolu-sut
 çikolatalı süt	kakaolu-sut
 bir bardak kakaolu süt	kakaolu-sut
 muzlu süt	b-muzlu-sut
@@ -2155,7 +2155,7 @@ schokobons	b-kinder-schoko-bons
 kinder bonbon	b-kinder-schoko-bons
 nutella	b-nutella-findik-kremasi
 bir kaşık nutella	b-nutella-findik-kremasi
-nutella yedim| nutella sürdüm	b-nutella-findik-kremasi
+nutella yedim| nutella sürdüm	b-nutella-findik-kremasi|a-findik-kremasi-light
 bir yemek kaşığı nutella	b-nutella-findik-kremasi
 iki yemek kaşığı nutella	b-nutella-findik-kremasi
 nutellalı ekmek	b-nutella-findik-kremasi
@@ -2321,7 +2321,7 @@ balonlu sakız	b-sakiz-sekerli
 sakız çiğnedim	b-sakiz-sekerli
 bir adet sakız	b-sakiz-sekerli
 sakız yedim	b-sakiz-sekerli
-olips sakız	b-sakiz-sekerli
+olips sakız	b-sakiz-sekerli|m-ck-olips
 bubble gum	b-sakiz-sekerli
 big babol	b-sakiz-sekerli
 bubblegum	b-sakiz-sekerli
@@ -2371,7 +2371,7 @@ karamel şekeri	b-karamel-sutlu
 bir karamel	b-karamel-sutlu
 werthers	b-karamel-sutlu
 werther's	b-karamel-sutlu
-werther's original	b-karamel-sutlu
+werther's original	b-karamel-sutlu|m-ck-werthers
 sütlü karamel şeker	b-karamel-sutlu
 toffee	b-karamel-sutlu
 tofi	b-karamel-sutlu
@@ -5814,7 +5814,7 @@ heinz acılı ketçap	a-ketcap-acili
 acili ketcap	a-ketcap-acili
 bir yemek kaşığı acılı ketçap	a-ketcap-acili
 tat acılı ketçap	a-ketcap-acili
-calve acılı ketçap	a-ketcap-acili
+calve acılı ketçap	a-ketcap-acili|m-kh-calve-ketcap
 light ketçap	a-ketcap-light
 ketçap light	a-ketcap-light
 az şekerli ketçap	a-ketcap-light
@@ -5839,7 +5839,7 @@ bir kaşık mayonez	mayonez
 mayonezi sürdüm	mayonez
 bir paket mayonez	mayonez
 mayonezli salata sosu	mayonez
-tat mayonez	mayonez
+tat mayonez	mayonez|m-kh-tat-mayonez
 eker mayonez	mayonez
 bir çay kaşığı mayonez	mayonez
 knorr mayonez	mayonez
@@ -7197,10 +7197,10 @@ viski kola patlamış mısır	a-viski-kola,patlamis-misir
 gin tonik ve sakız	a-cin-tonik,b-sakiz-sekerli
 votka redbull ve cips	a-votka-redbull,cips
 mojito ve cips	a-mojito,cips
-red bull ve albeni	a-enerji-icecegi-redbull,b-ulker-albeni
-redbull albeni	a-enerji-icecegi-redbull,b-ulker-albeni
-red bull ve snickers	a-enerji-icecegi-redbull,b-snickers
-monster ve snickers	a-enerji-icecegi-redbull,b-snickers
+red bull ve albeni	m-ic-red-bull,b-ulker-albeni
+redbull albeni	m-ic-red-bull,b-ulker-albeni
+red bull ve snickers	m-ic-red-bull,b-snickers
+monster ve snickers	m-ic-monster,b-snickers
 kola ve patlamış mısır	kola,patlamis-misir
 sinemada kola patlamış mısır	kola,patlamis-misir
 büyük patlamış mısır ve kola	kola,patlamis-misir
